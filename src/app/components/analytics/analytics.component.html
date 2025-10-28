@@ -1,0 +1,97 @@
+<div class="analytics-page">
+    <div class="page-header">
+        <h2>Analytics Dashboard</h2>
+        <p>Detailed insights and performance metrics</p>
+    </div>
+
+    <!-- Analytics Filters -->
+    <div class="filters-section">
+        <div class="filter-group">
+            <label>Date Range</label>
+            <select class="form-select">
+                <option>Last 7 days</option>
+                <option>Last 30 days</option>
+                <option>Last 90 days</option>
+                <option>Custom Range</option>
+            </select>
+        </div>
+        
+        <div class="filter-group">
+            <label>Metric Type</label>
+            <select class="form-select">
+                <option>All Metrics</option>
+                <option>Revenue</option>
+                <option>Users</option>
+                <option>Transactions</option>
+            </select>
+        </div>
+
+        <button class="btn-apply">Apply Filters</button>
+    </div>
+
+    <!-- Main Charts -->
+    <div class="charts-grid">
+        <div class="chart-container large">
+            <div class="chart-header">
+                <h4>Revenue Trend</h4>
+                <span class="chart-subtitle">Monthly revenue performance</span>
+            </div>
+            <div class="chart-placeholder">
+                <i class="bi bi-graph-up"></i>
+                <p>Revenue trend chart</p>
+            </div>
+        </div>
+
+        <div class="chart-container">
+            <div class="chart-header">
+                <h4>User Growth</h4>
+                <span class="chart-subtitle">New vs Returning</span>
+            </div>
+            <div class="chart-placeholder">
+                <i class="bi bi-people"></i>
+                <p>User growth chart</p>
+            </div>
+        </div>
+
+        <div class="chart-container">
+            <div class="chart-header">
+                <h4>Conversion Rate</h4>
+                <span class="chart-subtitle">Overall: 3.2%</span>
+            </div>
+            <div class="chart-placeholder">
+                <i class="bi bi-speedometer"></i>
+                <p>Conversion chart</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Performance Metrics -->
+    <div class="metrics-section">
+        <h4>Key Performance Indicators</h4>
+        <div class="metrics-grid">
+            <div class="metric-item">
+                <div class="metric-value">94.7%</div>
+                <div class="metric-label">Uptime</div>
+                <div class="metric-trend positive">+0.2%</div>
+            </div>
+            
+            <div class="metric-item">
+                <div class="metric-value">1.2s</div>
+                <div class="metric-label">Avg. Response</div>
+                <div class="metric-trend negative">-0.1s</div>
+            </div>
+            
+            <div class="metric-item">
+                <div class="metric-value">99.1%</div>
+                <div class="metric-label">Success Rate</div>
+                <div class="metric-trend positive">+0.3%</div>
+            </div>
+            
+            <div class="metric-item">
+                <div class="metric-value">2.4K</div>
+                <div class="metric-label">API Calls</div>
+                <div class="metric-trend positive">+12%</div>
+            </div>
+        </div>
+    </div>
+</div>

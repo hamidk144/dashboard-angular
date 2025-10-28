@@ -1,0 +1,141 @@
+<div class="settings-page">
+    <div class="page-header">
+        <h2>Account Settings</h2>
+        <p>Manage your account preferences and security settings</p>
+    </div>
+
+    <div class="settings-container">
+        <!-- Profile Settings -->
+        <div class="settings-section">
+            <div class="section-header">
+                <h4>Profile Information</h4>
+                <p>Update your personal details and profile information</p>
+            </div>
+
+            <form class="settings-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>First Name</label>
+                        <input type="text" class="form-control" value="John">
+                    </div>
+                    <div class="form-group">
+                        <label>Last Name</label>
+                        <input type="text" class="form-control" value="Doe">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" class="form-control" value="john.doe@example.com">
+                </div>
+
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" class="form-control" value="+1 (555) 123-4567">
+                </div>
+
+                <button type="submit" class="mt-3 btn-save">Save Changes</button>
+            </form>
+        </div>
+
+        <!-- Security Settings -->
+        <div class="settings-section">
+            <div class="section-header">
+                <h4>Security Settings</h4>
+                <p>Manage your password and security preferences</p>
+            </div>
+
+            <div class="security-options">
+                <div class="security-item">
+                    <div class="security-info">
+                        <h5>Change Password</h5>
+                        <p>Update your password regularly to keep your account secure</p>
+                    </div>
+                    <button class="btn-secondary">Change</button>
+                </div>
+
+                <div class="security-item">
+                    <div class="security-info">
+                        <h5>Two-Factor Authentication</h5>
+                        <p>Add an extra layer of security to your account</p>
+                    </div>
+                    <div class="toggle-switch">
+                        <input type="checkbox" id="2fa" checked>
+                        <label for="2fa" class="toggle-label"></label>
+                    </div>
+                </div>
+
+                <div class="security-item">
+                    <div class="security-info">
+                        <h5>Login Notifications</h5>
+                        <p>Get notified of new sign-ins from unknown devices</p>
+                    </div>
+                    <div class="toggle-switch">
+                        <input type="checkbox" id="notifications" checked>
+                        <label for="notifications" class="toggle-label"></label>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Preferences -->
+        <div class="settings-section">
+            <div class="section-header">
+                <h4>Preferences</h4>
+                <p>Customize your dashboard experience</p>
+            </div>
+
+            <div class="preference-options">
+                <div class="preference-item">
+                    <label class="preference-label">
+                        <input type="checkbox" checked>
+                        <span class="checkmark"></span>
+                        Email notifications for new transactions
+                    </label>
+                </div>
+
+                <div class="preference-item">
+                    <label class="preference-label">
+                        <input type="checkbox" checked>
+                        <span class="checkmark"></span>
+                        Weekly summary reports
+                    </label>
+                </div>
+
+                <div class="preference-item">
+                    <label class="preference-label">
+                        <input type="checkbox">
+                        <span class="checkmark"></span>
+                        Marketing communications
+                    </label>
+                </div>
+
+                <div class="preference-item">
+                    <label class="preference-label">
+                        <input type="checkbox" checked>
+                        <span class="checkmark"></span>
+                        Desktop notifications
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <!-- Danger Zone -->
+        <div class="settings-section danger-zone">
+            <div class="section-header">
+                <h4>Danger Zone</h4>
+                <p>Irreversible and destructive actions</p>
+            </div>
+
+            <div class="danger-actions">
+                <div class="danger-item">
+                    <div class="danger-info">
+                        <h5>Delete Account</h5>
+                        <p>Permanently delete your account and all associated data</p>
+                    </div>
+                    <button class="btn-danger">Delete Account</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

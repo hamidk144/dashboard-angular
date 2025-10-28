@@ -1,0 +1,186 @@
+.analytics-page {
+    .page-header {
+        margin-bottom: 2rem;
+
+        h2 {
+            color: #392f6b;
+            margin-bottom: 0.5rem;
+        }
+
+        p {
+            color: #6c757d;
+            margin: 0;
+        }
+    }
+
+    .filters-section {
+        background: white;
+        border-radius: 12px;
+        padding: 1.5rem;
+        margin-bottom: 2rem;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        display: flex;
+        gap: 1.5rem;
+        align-items: end;
+
+        .filter-group {
+            flex: 1;
+
+            label {
+                display: block;
+                margin-bottom: 0.5rem;
+                font-weight: 500;
+                color: #392f6b;
+            }
+
+            .form-select {
+                width: 100%;
+                padding: 0.75rem;
+                border: 1px solid #e9ecef;
+                border-radius: 6px;
+                background-color: #f8f9fa;
+                font-size: 0.9rem;
+
+                &:focus {
+                    outline: none;
+                    border-color: #635bfe;
+                }
+            }
+        }
+
+        .btn-apply {
+            background: #635bfe;
+            color: white;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 6px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+
+            &:hover {
+                background: #392f6b;
+            }
+        }
+    }
+
+    .charts-grid {
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr;
+        gap: 1.5rem;
+        margin-bottom: 2rem;
+
+        .chart-container {
+            background: white;
+            border-radius: 12px;
+            padding: 1.5rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+
+            &.large {
+                grid-column: span 2;
+            }
+
+            .chart-header {
+                margin-bottom: 1.5rem;
+
+                h4 {
+                    margin: 0;
+                    color: #392f6b;
+                }
+
+                .chart-subtitle {
+                    color: #6c757d;
+                    font-size: 0.875rem;
+                }
+            }
+
+            .chart-placeholder {
+                height: 250px;
+                background: #f8f9fa;
+                border-radius: 8px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                color: #6c757d;
+
+                i {
+                    font-size: 2.5rem;
+                    margin-bottom: 1rem;
+                    color: #635bfe;
+                }
+            }
+        }
+    }
+
+    .metrics-section {
+        background: white;
+        border-radius: 12px;
+        padding: 1.5rem;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+
+        h4 {
+            margin: 0 0 1.5rem 0;
+            color: #392f6b;
+        }
+
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+
+            .metric-item {
+                text-align: center;
+                padding: 1.5rem;
+                background: #f8f9fa;
+                border-radius: 8px;
+                transition: transform 0.3s ease;
+
+                &:hover {
+                    transform: translateY(-2px);
+                }
+
+                .metric-value {
+                    font-size: 2rem;
+                    font-weight: 600;
+                    color: #392f6b;
+                    margin-bottom: 0.5rem;
+                }
+
+                .metric-label {
+                    color: #6c757d;
+                    margin-bottom: 0.5rem;
+                }
+
+                .metric-trend {
+                    font-weight: 600;
+                    font-size: 0.875rem;
+
+                    &.positive { color: #20c997; }
+                    &.negative { color: #e83e8c; }
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .analytics-page {
+        .filters-section {
+            flex-direction: column;
+            align-items: stretch;
+        }
+
+        .charts-grid {
+            grid-template-columns: 1fr;
+
+            .chart-container.large {
+                grid-column: span 1;
+            }
+        }
+
+        .metrics-grid {
+            grid-template-columns: 1fr !important;
+        }
+    }
+}

@@ -1,0 +1,67 @@
+.background {
+ 
+  height: 100vh;
+  background-size: cover;
+  color:#635bfe;
+  background-color: #ebeaff ;
+}
+
+.btn-custom {
+  background-color: #635bfe;
+  transition: all 0.3s ease;
+  
+  &:hover:not(:disabled) {
+    background-color: #392f6b;
+    transform: translateY(-1px);
+  }
+  
+  &:disabled {
+    background-color: #6c757d;
+    cursor: not-allowed;
+  }
+}
+
+.form-container {
+  width: 100%;
+  max-width: 400px;
+}
+
+.form-header {
+  margin-bottom: 2rem;
+}
+
+.demo-credentials {
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  border-left: 4px solid #635bfe;
+}
+
+.spinner {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.invalid-feedback {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.875rem;
+  color: #e83e8c;
+}
+
+.is-invalid {
+  border-color: #e83e8c !important;
+}
+
+.text-primary {
+  color: #635bfe !important;
+  transition: color 0.3s ease;
+  
+  &:hover {
+    color: #392f6b !important;
+    text-decoration: underline;
+  }
+}
